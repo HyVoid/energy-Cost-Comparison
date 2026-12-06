@@ -15,7 +15,7 @@
 Use the free online fuel cost calculator for quick 60-second screening, or download the unlocked Microsoft Excel template to paste your own utility bills, generate board-ready charts, and save unlimited project scenarios. Every Excel download includes a 30-day unconditional money-back guarantee.
 
 > 🌐 **Try the Free Online Tool First**  
-> [**Launch the Free Online Industrial Fuel Cost & Heating TCO Calculator (Instant Browser App for Quick Energy Price Screening)**](https://hyvoid.github.io/industrial-energy-tco-calculator/)
+> [**Launch the Free Online Industrial Fuel Cost & Heating TCO Calculator (Instant Browser App for Quick Energy Price Screening)**](https://hyvoid.github.io/energy-Cost-Comparison/)
 >
 > 📥 **Get the Plug-and-Play Excel Spreadsheet**  
 > [**Download the Ready-to-Use Industrial Energy TCO & Fuel Cost Comparison Excel Template (.xlsx with Pre-Built Automated Formulas)**](https://www.theseusworkshop.com/l/wanpmw?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=industrial-energy-tco)
@@ -50,7 +50,7 @@ Open the **Project Input** panel and type in four basic numbers from your facili
 - **Company Discount Rate / WACC (%)** (your cost of capital or bank loan interest rate)
 - **Equipment Lifespan / Depreciation Period** (e.g., 10, 15, or 20 years)
 
-*Action:* Test your baseline facility numbers right now using the [**Free Online Industrial Fuel Cost & TCO Web Calculator (Browser Edition)**](https://hyvoid.github.io/industrial-energy-tco-calculator/).
+*Action:* Test your baseline facility numbers right now using the [**Free Online Industrial Fuel Cost & TCO Web Calculator (Browser Edition)**](https://hyvoid.github.io/energy-Cost-Comparison/).
 
 ---
 
@@ -165,7 +165,7 @@ Every toolkit is designed around a single practical goal: **turn complex enginee
 - 📥 **Get This Industrial Energy TCO & Fuel Cost Comparison Excel Model:**  
   [**Download the Unlocked Industrial Energy TCO & Fuel Comparison Excel Template (.xlsx) on Theseus Workshop**](https://www.theseusworkshop.com/l/wanpmw?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=industrial-energy-tco)
 - 🌐 **Bookmark the Free Online Browser Version:**  
-  [**Open the Free Online Industrial Energy Cost & TCO Web Calculator**](https://hyvoid.github.io/industrial-energy-tco-calculator/)
+  [**Open the Free Online Industrial Energy Cost & TCO Web Calculator**](https://hyvoid.github.io/energy-Cost-Comparison/)
 
 
 ---
