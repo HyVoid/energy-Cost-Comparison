@@ -37,14 +37,6 @@ Comparing raw fuel prices from utility bills often leads to costly capital mista
 This model answers the core budget question every plant manager, project engineer, and financial buyer needs to solve:
 > **"Once we combine fuel bills, equipment efficiency, installation CAPEX, and monthly utility fees, which heating option actually costs the least per year to own and operate?"**
 
-## Spreadsheet Preview
-
-Want to take a closer look before downloading? You can preview the spreadsheet in Google Sheets to explore its layout, structure, and calculation logic.
-
-**[View Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1WYf-Vyu4dJr6YtqqlDwLYE_gfkSsvXq3/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
-
-> **Note on Compatibility:** The Google Sheets preview may display occasional `#NAME?` errors or formula warnings due to differences between Google Sheets and Microsoft Excel formula compatibility. These are preview-only compatibility issues and do not affect the functionality of the original Excel workbook. For the intended formula behavior and full functionality, please download and open the `.xlsx` file in Microsoft Excel.
-
 ---
 
 ## How to Run an Industrial Fuel Cost & TCO Comparison in 1 Minute (Quick Start Tutorial)
