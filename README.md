@@ -1,550 +1,392 @@
 # Industrial Energy TCO Calculator & Fuel Cost Comparison Excel Template (Natural Gas vs. LPG vs. Electricity vs. Diesel)
-<img width="2880" height="1228" alt="image" src="https://github.com/user-attachments/assets/869c90a4-4548-491b-b4ae-65b7bca29c50" />
 
-# Industrial Energy TCO Calculator & Fuel Cost Comparison Excel Template: Compare Natural Gas, LPG (Propane), Electricity & Diesel Heating Costs
+<img width="2880" height="1228" alt="Industrial Energy TCO Calculator and Fuel Cost Comparison Dashboard Preview" src="https://github.com/user-attachments/assets/869c90a4-4548-491b-b4ae-65b7bca29c50" />
 
 ![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
-![Platform](https://img.shields.io/badge/Platform-Free%20Web%20Calculator%20%2B%20Excel%20Template-success)
-![Use Case](https://img.shields.io/badge/Use%20Case-Boiler%20vs%20Heat%20Pump%20Cost%20%26%20CAPEX%20ROI-orange)
-![Skill Level](https://img.shields.io/badge/Skill%20Level-Beginner%20Friendly%20%7C%20Copy%20%26%20Paste-brightgreen)
+![Format](https://img.shields.io/badge/Format-Excel%20Workbook%20(.xlsx)%20%2B%20Browser%20Trial-success)
+![Use Case](https://img.shields.io/badge/Use%20Case-Boiler%20vs%20Heat%20Pump%20TCO%20%26%20Fuel%20Switching-orange)
+![Focus](https://img.shields.io/badge/Focus-Useful%20Energy%20Cost%20(LCOH)%20%26%20CAPEX%20Recovery-informational)
 
-<p><strong>An instant, beginner-friendly <em>Industrial Energy Total Cost of Ownership (TCO) Calculator</em> and <em>Ready-to-Use Fuel Cost Comparison Excel Template (.xlsx)</em> built to compare Natural Gas, LPG (Propane), Electricity, and Diesel heating costs on an apples-to-apples useful energy ($/GJ, $/MMBtu, and $/kWh) basis. Automatically calculate steam and hot water boiler fuel switching savings, industrial heat pump vs. gas boiler running costs, energy unit conversions, upfront equipment CAPEX amortization, and annual utility OPEX budgets in one pre-built spreadsheet.</strong></p>
+An **Industrial Energy Total Cost of Ownership (TCO) Calculator and Fuel Cost Comparison Excel Template (`.xlsx`)** designed to compare **Natural Gas, LPG (Propane), Electricity (Heat Pumps / Electric Heating), and Diesel** on an apples-to-apples delivered useful energy basis (cost per Useful GJ, MMBtu, and kWh). Built for plant managers, mechanical and process engineers, procurement teams, and financial analysts, the workbook combines fuel heating values, boiler thermal efficiency or heat pump COP, upfront infrastructure CAPEX recovery, fixed monthly utility charges, and maintenance costs into a single economic ranking.
 
-**Test your numbers in your browser for free. Zero installation or account registration required.**
+**Try the workflow:** [Open the Interactive Browser Trial Experience](https://hyvoid.github.io/energy-Cost-Comparison/) — Explore a representative fuel-cost comparison workflow in your browser to see how the decision logic works. This browser trial demonstrates the core problem-solving process; it does not include the full workbook structure, multi-layer parameter governance, or complete Excel analysis capabilities.
 
-Use the free online fuel cost calculator for quick 60-second screening, or download the unlocked Microsoft Excel template to paste your own utility bills, generate board-ready charts, and save unlimited project scenarios. Every Excel download includes a 30-day unconditional money-back guarantee.
-
-> 🌐 **Try the Free Online Tool First**  
-> [**Launch the Free Online Industrial Fuel Cost & Heating TCO Calculator (Instant Browser App for Quick Energy Price Screening)**](https://hyvoid.github.io/energy-Cost-Comparison/)
->
-> 📥 **Get the Plug-and-Play Excel Spreadsheet**  
-> [**Download the Ready-to-Use Industrial Energy TCO & Fuel Cost Comparison Excel Template (.xlsx with Pre-Built Automated Formulas)**](https://www.theseusworkshop.com/l/wanpmw?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=industrial-energy-tco)
+**Use the Excel workbench:** [Get the Industrial Energy TCO & Fuel Cost Comparison Excel Workbook (`.xlsx`)](https://www.theseusworkshop.com/l/wanpmw?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=industrial-energy-tco) — Run the full offline analysis on your own utility tariffs and vendor quotes, test sensitivity scenarios, and save unlimited project cases locally.
 
 ---
 
-## What It Helps You Track & Solve: Heating Cost Pain-Point to Solution Mapping
+## Browser Demo vs. Excel Workbook at a Glance
 
-Comparing raw fuel prices from utility bills often leads to costly capital mistakes because electricity is billed in kWh, natural gas in m³ or Therms/MMBtu, and diesel or propane in liters or gallons. This **energy unit conversion and heating cost comparison spreadsheet** resolves the five biggest cost blind spots in **boiler replacement**, **fuel switching**, and **industrial heat pump electrification**:
+The **Browser Demo** (hosted via GitHub Pages) is a lightweight trial experience that walks through a representative fuel-comparison flow so you can see how useful energy normalization and TCO ranking work before committing to a spreadsheet. The **Excel Workbook (`.xlsx`)** is the complete, local analysis tool containing all nine structured worksheets—including separated input, parameter, calculation, sensitivity, dashboard, and governance layers.
 
-| High-Frequency Cost Pain Point & Search Need | The Hidden Financial Trap (What Goes Wrong) | How This Pre-Built TCO Calculator & Excel Template Solves It |
-| :--- | :--- | :--- |
-| **Comparing Confusing Fuel Units ($/kWh vs. $/m³ vs. $/Liter vs. $/MMBtu)** | Looking at raw unit prices ignores fuel heating values (calorific value) and equipment waste, making inefficient fuels look artificially cheap. | Automatically converts all fuel bills into **Cost per Delivered Useful Heat ($/GJ or $/MMBtu)** by factoring in **boiler thermal efficiency (%)** and **heat pump COP**. |
-| **Heat Pump vs. Gas Boiler Running Cost Uncertainty** | Assuming electric heat pumps are too expensive to run because electricity costs more per kWh than natural gas per m³. | Calculates the exact **OPEX-to-CAPEX payback trade-off**, showing how a 3.0x to 4.0x **Heat Pump COP** cuts total purchased energy volume and lowers annual heating bills. |
-| **Upfront Equipment & Infrastructure CAPEX Blind Spot** | Treating gas pipeline trenching fees, electrical transformer upgrades, or LPG storage tank installations as separate one-off costs. | Spreads upfront **CAPEX investment** accurately across the equipment's lifespan using your **Discount Rate (WACC)** and the **Capital Recovery Factor (CRF)** formula. |
-| **Surprise Monthly Utility Demand & Fixed Meter Fees** | Budgeting only for burned fuel while forgetting monthly electrical peak kW demand charges, gas capacity reservation fees, and burner maintenance. | Tracks both **variable fuel consumption** and **fixed monthly utility tariffs + annual O&M costs** to output a complete **Annual Total Cost of Ownership (TCO)**. |
-| **Fuel Price Spikes & Carbon Tax Budget Risk** | Static budgets become useless the moment natural gas, diesel, or commercial electricity tariffs jump by 20%. | Runs instant **multi-scenario fuel price sensitivity analysis**, automatically updating the cheapest fuel ranking and break-even price thresholds in real time. |
+| Capability / Component | Browser Demo (Trial Experience) | Excel Workbook (`.xlsx`) |
+|---|:---:|:---:|
+| **Best For** | Exploring the core TCO comparison concept and testing illustrative numbers | Running full facility fuel-switching, boiler replacement, and CAPEX approval analyses on real quotes |
+| **Access & Format** | Free browser walkthrough (no installation or account required) | Local Microsoft Excel `.xlsx` file (available via [Theseus Workshop](https://www.theseusworkshop.com/l/wanpmw?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=industrial-energy-tco)) |
+| **Privacy / Offline Use** | Runs in a web browser; use synthetic or non-confidential test values | Runs fully offline on your local computer; your utility bills and vendor quotes stay in your own files |
+| **Save & Reuse Project Cases** | Session-based trial only; not designed for multi-project archiving | Save unlimited project copies, track revisions, and reuse as a standardized internal template |
+| **Core Fuel & Efficiency Normalization** | Representative workflow for comparing Natural Gas, LPG, Electricity, and Diesel | Full dynamic calculation engine covering fuel calorific values, boiler efficiency (%), and heat pump COP |
+| **Infrastructure CAPEX & CRF Amortization** | Basic demonstration of capital cost impact | Dedicated `Infrastructure Assumptions` sheet with automated Capital Recovery Factor (CRF) / `PMT()` amortization |
+| **Fixed Utility Tariffs & Annual O&M** | Simplified summary view | Full tracking of monthly fixed demand/network charges and annual maintenance rates alongside variable fuel burn |
+| **Multi-Scenario Sensitivity Analysis** | Limited to manual spot adjustments | Dedicated `Sensitivity` worksheet tracking economic ranking shifts across fuel price scenarios |
+| **Executive Dashboard & Governance Sheets** | Basic visual output | Structured `Dashboard`, `Assumption Register`, `Home` navigation, and `User Guide` worksheets for auditability |
+| **Formula Transparency & Customization** | Fixed web interface | Unlocked Excel formulas (`MAP`, `LAMBDA`, `BYROW`, `PMT`, `RANK.EQ`) you can inspect, audit, and adapt |
 
-This model answers the core budget question every plant manager, project engineer, and financial buyer needs to solve:
-> **"Once we combine fuel bills, equipment efficiency, installation CAPEX, and monthly utility fees, which heating option actually costs the least per year to own and operate?"**
-
----
-
-## How to Run an Industrial Fuel Cost & TCO Comparison in 1 Minute (Quick Start Tutorial)
-
-You do not need an engineering degree or advanced financial modeling skills to run a professional energy audit. The workbook separates raw data entry from the pre-built calculation engine so you can generate an executive-ready **fuel switching and boiler replacement cost analysis** in four simple steps:
-
-### Step 1: Enter Your Baseline Annual Heating Demand & Project Lifespan
-Open the **Project Input** panel and type in four basic numbers from your facility records:
-- **Annual Useful Heating Demand** (in GJ/year or MMBtu/year)
-- **Annual Plant Operating Hours** (hours/year to measure equipment utilization)
-- **Company Discount Rate / WACC (%)** (your cost of capital or bank loan interest rate)
-- **Equipment Lifespan / Depreciation Period** (e.g., 10, 15, or 20 years)
-
-*Action:* Test your baseline facility numbers right now using the [**Free Online Industrial Fuel Cost & TCO Web Calculator (Browser Edition)**](https://hyvoid.github.io/energy-Cost-Comparison/).
+*Note: Exact pricing, delivery details, and commercial terms for the Excel workbook are listed on the [official product page](https://www.theseusworkshop.com/l/wanpmw?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=industrial-energy-tco).*
 
 ---
 
-### Step 2: Copy and Paste Local Utility Tariffs, Boiler Efficiency & Equipment Quotes
-Drop your local fuel rates and vendor quotation numbers directly into the input cells:
-- **Commercial Fuel Prices:** Natural gas tariff, bulk LPG / propane price, industrial electricity rate, and diesel fuel cost.
-- **Equipment Efficiency Ratings:** Combustion boiler thermal efficiency (typically 75% to 92%) and electric heat pump Coefficient of Performance (COP, typically 2.5 to 4.5).
-- **Installation & Fixed Costs:** Upfront CAPEX quote, monthly fixed utility connection/demand charges, and annual maintenance budget.
+## What It Helps You Track
 
-*All thermodynamic unit conversions, lower heating value (LHV) adjustments, and depreciation formulas calculate automatically in the background.*
+Comparing raw fuel prices from utility bills often leads to poor capital decisions because electricity is billed in kWh, natural gas in $\text{m}^3$ or Therms/MMBtu, and diesel or propane in liters, gallons, or kg. This workbook resolves the core analytical questions behind **boiler replacement**, **industrial fuel switching**, and **heat pump electrification**:
 
----
+| User Question / Cost Pain Point | What the Workbook Handles | Result or Decision Supported |
+|---|---|---|
+| **How do I compare confusing fuel units (kWh vs. $\text{m}^3$ vs. Liters vs. MMBtu)?** | Standardizes physical billing units using fuel calorific values (Lower Heating Value), boiler thermal efficiency (%), and electric heat pump COP. | Outputs apples-to-apples **Cost per Delivered Useful Energy (Levelized Cost of Heat / LCOH per Useful GJ)** across all four fuels. |
+| **Is an industrial heat pump actually cheaper to run than a gas boiler?** | Separates combustion efficiency loss from heat pump Coefficient of Performance (COP) while combining electricity tariffs, gas rates, and equipment CAPEX. | Reveals the exact **OPEX-vs.-CAPEX trade-off** and shows whether a higher COP offsets a higher per-unit electricity tariff. |
+| **Should we pay upfront infrastructure CAPEX to switch fuels?** | Consolidates pipeline trenching, electrical transformer upgrades, pressure regulation, or LPG/diesel storage tanks and amortizes them via WACC and lifespan. | Converts one-time installation quotes into an **Equivalent Annualized CAPEX** that compares directly against yearly fuel savings. |
+| **Are fixed utility fees and maintenance distorting our operating budget?** | Tracks variable fuel consumption alongside monthly fixed utility connection/demand charges and annual O&M maintenance budgets. | Produces a full-absorption **Annual Total Cost of Ownership (TCO)** rather than an incomplete fuel-only estimate. |
+| **Will our chosen fuel stay cheapest if energy prices move?** | Links all downstream calculations to centralized parameter tables and runs scenario matrices in the `Sensitivity` sheet. | Identifies **break-even price thresholds** and tests whether the top-ranked option stays optimal under market volatility. |
 
-### Step 3: Read the Instant LCOH Ranking & Annual TCO Cost Breakdown
-Check the **Executive Summary Dashboard** to see which energy source wins financially:
-- **Total Annual Fuel Required** (shown in both billing units and standardized GJ energy units)
-- **Annualized CAPEX vs. Annual Fuel & Maintenance OPEX Split**
-- **Levelized Cost of Heat (LCOH)** expressed as net cost per delivered useful GJ
-- **Side-by-Side Cost Ranking** comparing Natural Gas, LPG, Electricity, and Diesel
+At its core, the model answers one commercial question:
 
----
-
-### Step 4: Stress-Test Fuel Price Scenarios & Download the Pre-Built Excel Template for One-Click Reuse
-Adjust electricity or gas prices up and down to see the exact break-even point where switching fuels saves money.
-
-> 🚀 **Want to become a 1-minute energy cost analyst without touching a single complex formula?**  
-> Industrial thermodynamics and corporate capital budgeting are complex in theory, but **this Excel template already has every conversion rule, matching logic, and self-updating formula pre-built for you**.  
-> 
-> **You don't even need to double-click your mouse to drag or copy formulas down a column.** Simply download the Excel file to your computer, **copy and paste your own utility bills or vendor quotes into the input cells**, and watch the entire financial model, cost rankings, and executive charts update automatically. Even with zero financial modeling background, you can **spot the core business decision in 1 minute**, hand off tedious data crunching to a copy-paste template, and spend your peak season focused on high-value vendor negotiations and core operations.  
-> 
-> 👉 [**Download the Unlocked Industrial Energy TCO & Fuel Cost Comparison Excel Template (.xlsx) — Paste Your Data & Get Instant Decisions**](https://www.theseusworkshop.com/l/wanpmw?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=industrial-energy-tco)
+> **"Once we combine fuel prices, equipment conversion efficiency, upfront infrastructure CAPEX, fixed utility fees, and maintenance, which heating option actually costs the least per year to own and operate?"**
 
 ---
 
-## The Business Logic & Methodology: 4 Hidden Cost Blind Spots Explained in Plain English
+## Quick Start Workflow
 
-Most commercial heating and fuel-switching budgets fail in practice because decision-makers look only at the unit price on a fuel quote. Even if you have zero background in thermodynamics or corporate finance, understanding these four objective business facts will protect your budget from expensive miscalculations:
+The Excel workbook separates raw project inputs from engineering parameters, calculation formulas, and executive outputs so you can complete a structured fuel comparison in four steps:
 
-### 1. The "Raw Fuel Price" Blind Spot: Why You Must Pay for Delivered Heat, Not Purchased Fuel
-* **The Objective Fact:** Fuels are sold in completely different physical units ($/kWh for electricity, $/m³ for natural gas, $/liter for diesel, $/ton or gallon for LPG), and every piece of heating equipment wastes a different percentage of that fuel. A standard gas boiler running at 80% thermal efficiency throws 20% of the money you spend straight up the exhaust chimney as waste heat. Conversely, an industrial electric heat pump with a COP of 3.2 uses 1 unit of electricity to move 3.2 units of useful heat into your factory (an effective efficiency of 320%).
-* **Your Financial Stake:** If you compare raw fuel unit prices without adjusting for conversion efficiency, you will routinely pick the wrong fuel and overpay on annual energy bills by **15% to 40%**. This calculator converts every fuel into **Cost per Delivered Useful Gigajoule ($/Useful GJ)** so you see the true price of heat that actually enters your production process.
+### Step 1: Define Baseline Heating Demand & Financial Parameters (`Project Input`)
+Enter four project-level assumptions from your facility records:
+- **Annual Useful Heating Demand** (in Useful GJ/year or MWh/year, converted automatically)
+- **Annual Plant Operating Hours** (hours/year)
+- **Discount Rate / WACC (%)** (your cost of capital or hurdle rate)
+- **Equipment Lifespan / Amortization Period** (e.g., 10, 15, or 20 years)
 
-### 2. The "Cheap Fuel, Expensive Pipe" Blind Spot: Accounting for Upfront CAPEX and the Time Value of Money
-* **The Objective Fact:** Switching to a cheaper fuel often requires massive upfront Capital Expenditure (CAPEX). Piped natural gas offers low running costs but may require $300,000+ in pipeline trenching and connection fees; electric heat pumps require electrical substation upgrades; diesel and LPG require cheaper storage tanks but lock you into high monthly fuel bills. Simply dividing upfront CAPEX by 10 or 15 years is financially inaccurate because money tied up in equipment has an opportunity cost (bank loan interest or corporate WACC hurdle rate).
-* **Your Financial Stake:** Ignoring financing costs makes high-CAPEX projects look artificially profitable and gets your proposal rejected by the CFO. This template automatically applies the standard **Capital Recovery Factor (CRF)** formula:
-  $$\text{Annualized CAPEX} = \text{CAPEX} \times \frac{r(1+r)^n}{(1+r)^n - 1}$$
-  *(where $r$ is your annual interest/discount rate and $n$ is the equipment lifespan in years).* This turns a one-time upfront installation quote into an exact yearly cost that can be compared directly against annual fuel savings.
+### Step 2: Enter Local Fuel Tariffs, Efficiency Ratings & Infrastructure Quotes (`Fuel Assumptions` & `Infrastructure Assumptions`)
+Update the centralized parameter sheets with your local rates and vendor quotations:
+- **Commercial Fuel Prices:** Natural gas rate, bulk LPG / propane price, industrial electricity tariff, and diesel price.
+- **Equipment Performance:** Combustion boiler thermal efficiency (%) and electric heat pump COP.
+- **Capital & Fixed Costs:** Upfront equipment and infrastructure CAPEX, monthly fixed utility connection/demand charges, and annual maintenance rates.
 
-### 3. The "Hidden Utility Bill" Blind Spot: Fixed Demand Charges & Maintenance Overheads
-* **The Objective Fact:** Industrial utility bills include heavy fixed charges that you pay even when your factory is idle. High-capacity electric heating triggers monthly **peak kW demand charges** from the power grid; natural gas utilities charge **pipeline capacity reservation fees**; diesel and biomass boilers require frequent burner cleaning, fuel handling, and emissions maintenance.
-* **Your Financial Stake:** Leaving fixed utility tariffs and maintenance out of your spreadsheet underestimates real-world annual operating expenses (OPEX) by **15% to 30%**. This model combines **Annualized CAPEX + Variable Fuel Burn + Fixed Monthly Utility Charges + Annual Maintenance (O&M)** into a single, audit-proof **Total Cost of Ownership (TCO)**.
+### Step 3: Review the Automated TCO Breakdown & LCOH Ranking (`Calculation Engine` & `Dashboard`)
+Inspect the calculated outputs without manually rebuilding formulas:
+- **Required Annual Physical Fuel Volume** (in billing units and standardized GJ)
+- **Annualized CAPEX vs. Variable Fuel, Fixed Utility, and O&M OPEX Split**
+- **Normalized Cost per Delivered Useful GJ (LCOH)**
+- **Side-by-Side Economic Ranking** across Natural Gas, LPG, Electricity, and Diesel
 
-### 4. The "Single-Price Gamble" Blind Spot: Protecting Your Margin Against Energy Market Swings
-* **The Objective Fact:** Boilers and heat pumps stay in your facility for 10 to 25 years, while electricity, natural gas, and oil prices fluctuate every quarter. A fuel choice that saves $20,000 today can turn into a $50,000 annual loss if gas tariffs rise by 25% or carbon taxes take effect.
-* **Your Financial Stake:** Making a multi-year equipment purchase based on today's single spot price exposes your company's operating margin to severe market risk. The template's built-in **Sensitivity Matrix** lets you test price changes in seconds, showing you the exact break-even fuel price before you sign a vendor contract.
+### Step 4: Stress-Test Energy Price Scenarios & Document Assumptions (`Sensitivity` & `Assumption Register`)
+Review how ranking positions shift when gas, electricity, diesel, or LPG tariffs move up or down, and record quote sources and engineering notes in the `Assumption Register` before sharing the `Dashboard` for CAPEX review.
 
----
-
-## Manual Scratch Spreadsheets vs. This Pre-Built Fuel Cost Comparison Excel Template
-
-| Operational Comparison Dimension | Building a Scratch Spreadsheet Yourself (Manual Approach) | Using This Pre-Built Energy TCO Excel Template (Plug-and-Play) |
-| :--- | :--- | :--- |
-| **Energy Unit & Calorific Value Conversion** | Requires manually looking up Lower Heating Values (LHV) for gas, LPG, and diesel, then writing custom conversion formulas that easily break. | **Pre-configured calorific value lookup and unit normalization** automatically converts kWh, m³, liters, kg, and MMBtu into standardized **$/Useful GJ**. |
-| **Boiler Flue Loss vs. Heat Pump COP Math** | Beginners often multiply or divide efficiency percentages incorrectly, mixing up combustion heat loss with heat pump COP multipliers. | **Built-in thermodynamic logic** automatically adjusts fuel consumption volume based on your exact **boiler thermal efficiency (%)** and **heat pump COP**. |
-| **Upfront CAPEX Amortization & WACC** | Ignores upfront pipeline/transformer installation costs or uses rough straight-line division that fails corporate finance review. | **Automated Capital Recovery Factor (CRF) engine** converts upfront equipment CAPEX and WACC discount rates into exact **Equivalent Annual Cost (EAC)**. |
-| **Fixed Demand Tariffs & O&M Schedules** | Tracks only burned fuel unit rates, missing monthly electrical peak demand fees, meter charges, and annual boiler/compressor servicing. | **Full-absorption OPEX accounting** tracks variable fuel burn, fixed monthly utility fees, and annual maintenance side by side. |
-| **Formula Maintenance & Data Entry Speed** | Requires hours of setting up tables, fixing `#REF!` or `#DIV/0!` errors, and double-clicking to drag formulas across rows. | **Zero formula dragging or setup required.** Paste your numbers into the unlocked input table and get instant results in **under 60 seconds**. |
-| **Board & Client Presentation Readiness** | Raw, unformatted gridlines that require hours of cleanup before showing to a client, boss, or CFO. | **Executive-ready dashboard and structured comparison tables** built for immediate inclusion in CAPEX approval memos and client proposals. |
+> **Browser Demo vs. Full Excel Scope:** You can try Steps 1–3 with simplified representative inputs in the [Interactive Browser Trial Experience](https://hyvoid.github.io/energy-Cost-Comparison/). Complete infrastructure CAPEX modeling, multi-scenario sensitivity tables, assumption governance, and saved project workbooks require the [Excel Workbook (`.xlsx`)](https://www.theseusworkshop.com/l/wanpmw?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=industrial-energy-tco).
 
 ---
 
-## Who This Is For: Job Roles, Search Scenarios & Ready-to-Use Excel Use Cases
+## The Business Logic & Methodology
 
-Whether you are a first-time analyst tasked with comparing utility bills or an experienced engineer preparing a formal capital budget, this toolkit eliminates hours of manual spreadsheet setup:
+### The Industry Logic Behind Industrial Heating TCO (and 4 Costly Blind Spots)
 
-- **Facility Managers, Plant Supervisors & Small Factory Owners** searching for a **factory heating cost comparison calculator** or **boiler fuel switching Excel spreadsheet**: Quickly evaluate whether switching from expensive Diesel or bulk LPG (Propane) to piped Natural Gas or an Electric Heat Pump will actually lower your total annual plant budget.
-- **Junior Financial Analysts, Accountants & CAPEX Controllers** needing a **ready-to-use CAPEX approval and TCO financial model template**: Audit engineering vendor quotes in 1 minute using standardized WACC discount rates, annualized CAPEX recovery, and transparent lifecycle OPEX breakdowns without learning thermodynamics from scratch.
-- **Commercial HVAC, Boiler & Heat Pump Sales Engineers** looking for an **interactive heat pump vs. gas boiler ROI sales calculator**: Run live numbers during client discovery calls to prove how a high-COP heat pump or high-efficiency condensing boiler offsets higher upfront equipment prices through lower annual energy bills.
-- **Procurement Specialists & Industrial Energy Buyers** needing a **fuel vendor quote comparison Excel sheet**: Normalize competing quotes from natural gas utilities, bulk propane distributors, diesel suppliers, and commercial electricity providers into one objective **$/Useful GJ benchmark**.
-- **Mechanical, Process & Junior Plant Engineers** looking for a **Levelized Cost of Heat (LCOH) and energy unit conversion template**: Translate technical efficiency ratings (kW, BTU/hr, boiler efficiency %, COP) into CFO-ready financial metrics for internal project approval.
-- **Energy Consultants, Auditors & Sustainability Advisors** needing an **ASHRAE Level 2/3 financial analysis & industrial decarbonization spreadsheet**: Generate fast, repeatable multi-option fuel comparisons and carbon-reduction business cases for manufacturing clients.
-- **EPC Contractors & Design-Build Bidding Teams** searching for a **technical-commercial heating bid comparison matrix**: Present clear 10-to-20-year lifecycle cost trade-offs to project owners during feasibility and Pre-FEED phases.
+> **Core Principle:** A factory does not buy fuel for its own sake—it buys *delivered useful heat* over the life of an asset. Raw fuel quotes cannot rank heating technologies reliably until conversion efficiency, capital recovery, fixed utility charges, and price sensitivity are evaluated on a single lifecycle basis.
+
+Most commercial heating budgets go off track because of four recurring analytical blind spots:
+
+#### 1. The "Raw Fuel Price" Blind Spot
+- **What happens in practice:** A procurement team compares quoted unit tariffs (electricity per kWh, gas per $\text{m}^3$, diesel per liter, LPG per kg) and shortlists the fuel that looks cheapest per unit.
+- **Why the common approach fails:** Different fuels carry different heating values, and heating systems convert fuel at vastly different efficiencies. A combustion boiler running at $80\%$ thermal efficiency loses $20\%$ of purchased fuel energy as flue and thermal waste, whereas an industrial heat pump with a COP of $3.2$ delivers $3.2$ units of useful heat per $1$ unit of electricity consumed.
+- **The consequence:** Inefficient options appear artificially cheap while high-COP electric options are dismissed prematurely, leading to suboptimal fuel selection and higher annual energy bills.
+- **How this workbook addresses it:** The `Fuel Assumptions` and `Calculation Engine` sheets convert every option into **Cost per Delivered Useful Gigajoule** before any commercial ranking is calculated.
+
+#### 2. The "Cheap Fuel, Expensive Pipe" Blind Spot
+- **What happens in practice:** An engineering estimate compares annual fuel bills and selects piped natural gas or an electric heat pump while treating pipeline trenching, substation upgrades, or storage tank installation as separate one-off capital budgets.
+- **Why the common approach fails:** Even when upfront CAPEX is considered, dividing CAPEX by a simple payback period or straight-line lifespan ignores the time value of money (corporate WACC or financing interest).
+- **The consequence:** Capital-intensive fuel switches look artificially profitable in operational reviews and run into pushback during financial/CFO approval—or tie up capital that never earns back its hurdle rate.
+- **How this workbook addresses it:** The workbook consolidates all technology-specific infrastructure quotes in `Infrastructure Assumptions` and applies the standard **Capital Recovery Factor (CRF)** via Excel's `PMT()` logic:
+
+$$\text{Annualized CAPEX} = \text{CAPEX} \times \frac{r(1+r)^n}{(1+r)^n - 1}$$
+
+where $r$ is the annual discount rate (WACC) and $n$ is the capital recovery period in years. This translates upfront CAPEX into an equivalent annual cost directly comparable to yearly OPEX.
+
+#### 3. The "Hidden Utility Bill" Blind Spot
+- **What happens in practice:** Budgets model only metered fuel burn ($P \times Q$) and omit monthly fixed grid/pipeline tariffs and equipment servicing.
+- **Why the common approach fails:** Industrial energy contracts include recurring non-volumetric charges—such as electrical peak kW demand charges, natural gas capacity reservation fees, meter fees, and annual burner or compressor maintenance—that apply regardless of output swings.
+- **The consequence:** Real-world annual operating expenditure exceeds the approved budget, eroding expected fuel-switching savings.
+- **How this workbook addresses it:** The `Calculation Engine` combines **Annualized CAPEX + Variable Fuel Cost + Annual Fixed Utility Charges + Annual Maintenance (O&M)** into one consolidated **Annual TCO**.
+
+#### 4. The "Single-Price Gamble" Blind Spot
+- **What happens in practice:** A 15-year boiler or heat pump commitment is justified using a single snapshot of today's utility rates.
+- **Why the common approach fails:** Electricity tariffs, natural gas contracts, LPG regional pricing, and diesel markets shift frequently, and carbon pricing can change relative spreads over an asset's lifetime.
+- **The consequence:** An option that leads by a narrow margin today can fall to second or third place after a modest tariff shift.
+- **How this workbook addresses it:** Because every downstream metric references centralized parameter tables, the `Sensitivity` sheet recalculates total cost and ranking stability across multiple price scenarios automatically.
 
 ---
 
-## When You Need This Heating Cost Calculator: Long-Tail Scenarios & Common Questions (FAQ)
+### Why Understanding Useful-Energy TCO Is Easy — But Applying It Yourself Breaks Down
 
-If you typed any of these practical questions into Google, this web calculator and Excel template has the exact formulas pre-built to give you an immediate answer:
+On paper, calculating $\text{TCO} = \text{Annualized CAPEX} + \text{Annual OPEX}$ sounds straightforward. In practice, building and maintaining a multi-fuel comparison model from scratch breaks down because several technical and financial variables must remain synchronized across four incompatible fuel systems:
 
-### 1. How do I compare the real running cost of an Industrial Electric Heat Pump vs. a Natural Gas Boiler?
-Electric tariffs per kWh almost always look higher than natural gas tariffs per m³ or Therm. To find the real winner, enter your local electricity rate, gas price, boiler efficiency (e.g., 82%), and heat pump COP (e.g., 3.5) into the model. The template calculates the exact **Electricity-to-Gas Price Ratio (Spark Spread)** and incorporates upfront transformer/equipment CAPEX to show you the net annual savings or cost penalty.
-
-### 2. Is it worth paying upfront pipeline CAPEX to switch our factory from Diesel or LPG (Propane) to Natural Gas?
-Off-grid factories burning diesel or bulk LPG pay high variable fuel prices but face large upfront construction quotes to connect to a municipal natural gas pipeline. Paste the pipeline CAPEX quote, your company's discount rate (WACC), and your annual fuel usage into the spreadsheet to see if the annual gas bill savings outweigh the amortized pipeline investment.
-
-### 3. How do I convert kWh, m³, Liters, kg, MMBtu, and GJ into one comparable heating cost unit?
-Stop hunting for conversion factors across engineering handbooks. This template automatically normalizes different physical billing units and fuel calorific values into **Cost per Delivered Useful Gigajoule ($/GJ)**, eliminating unit conversion errors in your budget proposal.
-
-### 4. Can I use this Excel template if I have zero financial modeling or engineering background?
-Yes. Every thermodynamic equation, unit conversion, and financial amortization formula is already built and verified inside the workbook. You only need to copy and paste your basic quote numbers (fuel price, equipment price, and operating hours) into the clearly marked input cells—no formula writing, cell linking, or dragging required.
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
+|---|---|---|
+| **Mixed Physical Units & Heating Values** | Mixing kWh, $\text{m}^3$, liters, kg, MWh, and GJ across rows introduces silent unit-conversion errors or hard-coded constants that are hard to audit. | Centralizes unit conversion rules and Lower Heating Values in `Project Input` and `Fuel Assumptions`, normalizing all outputs to Useful GJ. |
+| **Dual Conversion Logic (Boiler % vs. Heat Pump COP)** | Combustion systems divide demand by efficiency ($< 100\%$), while heat pumps divide demand by COP ($> 1.0$). Manual copy-paste formulas often invert or conflate the two regimes. | Uses dynamic `MAP()`, `LAMBDA()`, and `IF()` logic in `Fuel Assumptions` to apply the correct conversion formula automatically per technology type. |
+| **Fragmented Infrastructure CAPEX Items** | Pipeline connections, electrical upgrades, pressure regulators, and tanks are often added as ad-hoc rows that get missed when summing CAPEX or recalculating amortization. | Aggregates technology-specific infrastructure line items dynamically via `BYROW()` and `SUM()` in `Infrastructure Assumptions` before feeding `PMT()`. |
+| **Coupled CAPEX, Discount Rate & Lifespan** | Changing the WACC or depreciation period requires updating separate formulas across multiple tabs, often leaving stale numbers on summary charts. | Links `Project Input` named ranges directly to the `Calculation Engine`, updating annualized CAPEX, TCO, and LCOH across every fuel simultaneously. |
+| **Invalid Inputs Causing Silent Errors** | Entering a $0\%$ efficiency, negative tariff, or blank COP can trigger `#DIV/0!` cascades or misleading zero-cost rankings that look valid at a glance. | Enforces explicit input validation rules across demand, hours, WACC, lifespan, prices, efficiencies, COP, CAPEX, and maintenance rates. |
+| **Ranking Instability Across Price Scenarios** | Testing "what if gas rises or power drops?" typically forces users to duplicate sheets, breaking cross-sheet references and manual sort orders. | Uses dynamic arrays and `RANK.EQ()` in the `Sensitivity` layer to recalculate economic rankings cleanly without duplicating the model. |
 
 ---
 
-## About Theseus Workshop
+### Everyday DIY Spreadsheets vs. This Workbook
 
-**Theseus Workshop** builds plug-and-play Microsoft Excel templates and browser-based decision calculators for business, operations, and capital allocation problems.
+An experienced engineer or analyst can build a custom TCO sheet from scratch given enough time. The difference is how consistently the model holds up when tariffs, quotes, and reviewers change:
 
-Every toolkit is designed around a single practical goal: **turn complex engineering and financial math into a 1-minute copy-and-paste workflow so professionals and beginners alike can make clear, data-backed decisions immediately.**
+| Real-World Challenge | Common DIY / Manual Approach | How This Workbook Handles It |
+|---|---|---|
+| **Initial Setup & Unit Conversion** | Researching calorific values, building conversion columns, and verifying unit math from scratch for each project. | Pre-structured `Fuel Assumptions` and `Calculation Engine` sheets standardize energy normalization immediately while keeping assumptions editable. |
+| **Updating Vendor Quotes & Utility Rates** | Editing hard-coded cells across multiple calculation tabs and manually checking that charts and totals stayed linked. | Single-source parameter layers (`Project Input`, `Fuel Assumptions`, `Infrastructure Assumptions`) cascade updates automatically to the `Dashboard`. |
+| **Evaluating Heat Pumps Alongside Boilers** | Maintaining separate workbooks or bespoke workarounds for combustion efficiency versus electric COP. | Evaluates Natural Gas, LPG, Electricity (Heat Pump/Electric), and Diesel side by side inside one consistent calculation engine. |
+| **Sensitivity & Break-Even Checks** | Saving multiple file versions ("Gas_High_v2.xlsx") and manually copying outputs into a comparison table. | Built-in `Sensitivity` sheet runs structured scenario checks and displays ranking shifts automatically. |
+| **Review, Auditability & Handover** | Formulas buried in unformatted grids with no record of where fuel prices or efficiency figures came from. | Separates presentation (`Dashboard`) from logic (`Calculation Engine`) and includes `Assumption Register` and `User Guide` sheets to support review—while leaving final assumptions and commercial judgment firmly under user control. |
 
-- 🛒 **Browse All Ready-to-Use Business, Financial & Engineering Excel Templates:**  
-  [**Visit the Official Theseus Workshop Store (theseusworkshop.com) to Explore Our Full Collection of Decision-Support Spreadsheets**](https://www.theseusworkshop.com/)
-- 📥 **Get This Industrial Energy TCO & Fuel Cost Comparison Excel Model:**  
-  [**Download the Unlocked Industrial Energy TCO & Fuel Comparison Excel Template (.xlsx) on Theseus Workshop**](https://www.theseusworkshop.com/l/wanpmw?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=industrial-energy-tco)
-- 🌐 **Bookmark the Free Online Browser Version:**  
-  [**Open the Free Online Industrial Energy Cost & TCO Web Calculator**](https://hyvoid.github.io/energy-Cost-Comparison/)
+---
 
+## Who Uses It & Supported Scenarios
+
+### Intended Users
+- **Facility Managers, Plant Supervisors & Operations Leads:** Compare total annual heating costs when evaluating boiler replacement or switching away from Diesel or bulk LPG.
+- **Mechanical, Process & Plant Engineers:** Translate thermal demand (GJ or MWh), boiler efficiency, and heat pump COP into standardized financial comparisons for capital requests.
+- **Financial Analysts & CAPEX Controllers:** Audit engineering vendor proposals using consistent WACC discounting, CRF capital recovery, and full-absorption OPEX breakdowns.
+- **Commercial HVAC, Boiler & Heat Pump Sales Engineers:** Walk prospective clients through lifecycle operating cost vs. upfront equipment trade-offs during feasibility discussions.
+- **Industrial Energy Buyers & Procurement Specialists:** Normalize competing quotes from gas utilities, propane distributors, diesel suppliers, and electric utilities into a single Cost per Useful GJ benchmark.
+- **Energy Auditors, Sustainability Advisors & EPC Bidding Teams:** Support Pre-FEED feasibility studies, industrial decarbonization business cases, and technical-commercial bid comparisons.
+
+### Supported Decision Scenarios
+- **Industrial Heat Pump vs. Natural Gas Boiler:** Test whether a high-COP electric heat pump offsets higher electricity tariffs and electrical upgrade CAPEX compared to a condensing or standard gas boiler.
+- **Diesel or Bulk LPG to Piped Natural Gas Conversion:** Evaluate whether annual fuel savings justify upfront municipal gas pipeline connection and trenching CAPEX under your company's WACC and payback horizon.
+- **Multi-Fuel Unit & Quote Normalization:** Convert quotes priced in kWh, $\text{m}^3$, liters, kg, MWh, and GJ into one comparable Cost per Delivered Useful GJ metric.
+- **Tariff Volatility Stress-Testing:** Check whether a preferred fuel choice remains cost-effective if natural gas, electricity, or oil prices fluctuate.
+
+### Scope Boundaries & Limitations
+This workbook is designed for **steady-state annual thermal energy TCO screening, fuel switching evaluation, and conceptual/Pre-FEED capital comparison** across Natural Gas, LPG, Electricity, and Diesel. Out of the box, it is **not** intended as:
+- A dynamic hourly/sub-hourly thermal load or weather-bin simulation model (e.g., seasonal COP curves or time-of-use hourly dispatch optimization).
+- A mechanical equipment sizing or detailed thermodynamic process engineering tool.
+- A full corporate tax, accelerated depreciation, or jurisdiction-specific carbon credit/subsidy accounting model (though users can adapt the unlocked workbook to add local tax or incentive lines).
 
 ---
 
 ## Technical Details
 
 <details>
-<summary><strong>For technical reviewers, Excel practitioners, and collaborators</strong></summary>
+<summary><strong>Expand for workbook architecture, data flow, example scenario, formula reference, and validation rules</strong></summary>
 
-## Workbook Architecture
+### Workbook Architecture
 
-The workbook follows a layered architecture that separates data entry, engineering assumptions, calculation logic, and executive reporting. This separation minimizes formula maintenance while making every calculation traceable back to a single source of truth.
+The Excel workbook uses a layered architecture that separates user inputs, centralized engineering and financial assumptions, calculation logic, sensitivity testing, executive presentation, and governance. Every downstream calculation references upstream parameter sheets rather than hard-coded constants.
 
 ```text
                  Project Inputs
-                        │
-                        ▼
+                        |
+                        v
              Project Input Parameters
-                        │
-                        ▼
+                        |
+                        v
           Fuel & Infrastructure Assumptions
-                        │
-                        ▼
+                        |
+                        v
              Calculation Engine (TCO)
-                        │
-          ┌─────────────┴─────────────┐
-          ▼                           ▼
+                        |
+          +-------------+-------------+
+          v                           v
 Sensitivity Analysis          Executive Dashboard
-          │                           │
-          └─────────────┬─────────────┘
-                        ▼
+          |                           |
+          +-------------+-------------+
+                        v
                Commercial Recommendation
 ```
 
 | Layer | Primary Worksheets | Responsibility |
-|--------|-------------------|----------------|
-| Navigation | Home | User guidance and workflow |
-| Input Layer | Project Input | Project-specific operating assumptions |
-| Parameter Layer | Fuel Assumptions, Infrastructure Assumptions | Engineering and financial assumptions maintained in one place |
-| Calculation Layer | Calculation Engine | Useful energy conversion, annual fuel usage, TCO, normalized cost |
-| Analysis Layer | Sensitivity | Market scenario testing and ranking changes |
-| Presentation Layer | Dashboard | Executive decision support |
-| Governance Layer | Assumption Register, User Guide | Auditability and operating procedures |
+|---|---|---|
+| Navigation | `Home` | User orientation and workflow navigation |
+| Input Layer | `Project Input` | Facility-specific thermal demand, operating hours, WACC, and amortization period |
+| Parameter Layer | `Fuel Assumptions`, `Infrastructure Assumptions` | Centralized fuel prices, heating values, efficiencies/COP, CAPEX, fixed charges, and O&M rates |
+| Calculation Layer | `Calculation Engine` | Useful energy conversion, annual physical fuel consumption, annualized CAPEX, TCO, LCOH, and ranking |
+| Analysis Layer | `Sensitivity` | Multi-scenario fuel price testing and economic ranking stability |
+| Presentation Layer | `Dashboard` | Executive decision-support summary and visual breakdown |
+| Governance Layer | `Assumption Register`, `User Guide` | Audit trail for input sources and operating instructions |
 
 ### Information Flow
 
-```
+```text
 Project Inputs
-      │
-      ▼
+      |
+      v
 Engineering Assumptions
-      │
-      ▼
+      |
+      v
 Physical Energy Conversion
-      │
-      ▼
-Fuel Consumption
-      │
-      ▼
-Operating Cost
-      │
-      ▼
-Infrastructure Cost
-      │
-      ▼
-Annualized CAPEX
-      │
-      ▼
-Total Cost of Ownership
-      │
-      ▼
-Normalized Cost per Useful Energy
-      │
-      ▼
-Economic Ranking
-```
-
-Every downstream calculation references upstream parameter sheets rather than hard-coded constants. As a result, updating a fuel price, equipment efficiency, discount rate, or infrastructure investment automatically refreshes every dependent calculation throughout the workbook.
-
----
-
-## Three Traps That Catch Even Experienced Energy Analysts
-
-### Trap 1 — Comparing Fuel Prices Instead of Delivered Useful Energy
-
-A purchasing decision is made because Natural Gas appears cheaper than Electricity on a price-per-unit basis.
-
-Unfortunately, those units are not directly comparable.
-
-Natural Gas, LPG, Diesel, and Electricity all use different physical measurement systems and different conversion efficiencies.
-
-Comparing only procurement prices ignores the amount of useful energy actually delivered to the process.
-
-| Comparison | Incorrect Approach | Correct Approach |
-|------------|-------------------|------------------|
-| Primary Metric | Fuel price | Cost per Useful GJ |
-| Equipment Performance | Ignored | Efficiency and COP included |
-| Result | Misleading ranking | Comparable economic basis |
-
-The workbook first converts every option into identical useful energy output before any financial comparison begins.
-
-This ensures that competing technologies are evaluated on equivalent thermal performance rather than incompatible purchasing units.
-
-<details>
-<summary>Formula logic</summary>
-
-Useful Energy Demand
-
-↓
-
-Required Physical Fuel
-
-↓
-
-Equipment Efficiency
-
-↓
-
+      |
+      v
 Annual Fuel Consumption
+      |
+      v
+Operating Cost (Variable Fuel + Fixed Charges + O&M)
+      |
+      v
+Infrastructure CAPEX & Annualized Capital Recovery
+      |
+      v
+Annual Total Cost of Ownership (TCO)
+      |
+      v
+Normalized Cost per Useful Energy (LCOH)
+      |
+      v
+Economic Ranking & Sensitivity Stability
+```
 
-↓
+### Browser Trial Architecture vs. Excel Workbook
 
-Annual Fuel Cost
-
-</details>
+The GitHub Pages trial (`https://hyvoid.github.io/energy-Cost-Comparison/`) implements a simplified, client-side web walkthrough of the core fuel-normalization and TCO logic for interactive exploration. It does not replicate the nine-worksheet Excel architecture, `Infrastructure Assumptions` itemized aggregation, `Sensitivity` scenario matrix, `Assumption Register`, or local `.xlsx` saving/export workflows.
 
 ---
 
-### Trap 2 — Ignoring Infrastructure Investment
+### Illustrative Example Scenario
 
-A project recommendation is made using annual operating cost only.
+*The following scenario is an illustrative example demonstrating how the workbook evaluates competing technologies under shared assumptions:*
 
-Months later, the implementation budget reveals that one option requires significant electrical upgrades, gas pipeline installation, pressure regulation equipment, or storage infrastructure.
-
-The original recommendation suddenly becomes financially unattractive.
-
-By incorporating infrastructure investment directly into lifecycle ownership cost, the workbook prevents capital expenditure from becoming an afterthought.
-
-Instead of asking
-
-> "Which option has the lowest operating cost?"
-
-the model asks
-
-> "Which option costs the least to own over time?"
-
-The corrected recommendation includes:
-
-- Infrastructure CAPEX
-- Annual maintenance
-- Capital recovery
-- Fixed utility charges
-- Fuel expenditure
-
-Only after these components are combined can two technically feasible solutions be compared fairly.
-
-<details>
-<summary>Formula logic</summary>
-
-```
-Annual Infrastructure CAPEX
-        +
-Annual Maintenance Cost
-        +
-Annual Fuel Cost
-        +
-Annual Fixed Charges
-        =
-Annual TCO
-```
-
-</details>
-
----
-
-### Trap 3 — Assuming Today's Energy Prices Will Stay Constant
-
-Many investment decisions are approved using today's market prices as though they represent the next ten or fifteen years.
-
-Energy markets rarely behave that way.
-
-Natural gas prices fluctuate.
-
-Electricity tariffs change.
-
-Diesel prices respond to global supply disruptions.
-
-LPG markets vary significantly by region.
-
-A recommendation that appears optimal today may become the second- or third-best option after only modest price movement.
-
-Instead of presenting a single "best answer," the workbook evaluates how robust each solution remains under changing assumptions.
-
-| Scenario | Traditional Spreadsheet | This Workbook |
-|-----------|------------------------|---------------|
-| Fuel price changes | Manual rebuilding | Automatic recalculation |
-| CAPEX revision | Multiple formulas updated manually | Central parameter update |
-| Ranking comparison | Difficult | Automatic |
-| Scenario evaluation | One case at a time | Multiple comparable scenarios |
-
-Commercial decisions become significantly more reliable because stakeholders can see **whether a recommendation remains optimal under realistic market uncertainty**, rather than only under today's assumptions.
-
-<details>
-<summary>Formula logic</summary>
-
-```
-Parameter Update
-        │
-        ▼
-Fuel Cost
-        │
-        ▼
-Annual TCO
-        │
-        ▼
-Normalized Cost
-        │
-        ▼
-Economic Ranking
-```
-
-</details>
-
----
-
-## Example Scenario
-
-A food manufacturing facility plans to replace its aging steam generation system.
-
-The engineering team identifies four technically feasible alternatives:
-
+A food manufacturing facility plans to replace its aging steam generation system and identifies four technically feasible options:
 - Natural Gas Boiler
 - LPG Boiler
 - Electric Heat Pump
 - Diesel Boiler
 
-The project requires approximately **18,000 Useful GJ** of annual thermal energy, operates **5,200 hours per year**, and uses an **8% discount rate** with a **15-year capital recovery period**.
+**Shared Project Inputs:**
+- Annual Thermal Demand: **18,000 Useful GJ**
+- Operating Hours: **5,200 hours/year**
+- Discount Rate (WACC): **8%**
+- Capital Recovery Period: **15 years**
 
-Looking only at fuel prices, the procurement team initially favors Natural Gas because it has the lowest unit fuel cost.
+Looking solely at unit fuel prices, the procurement team initially favors Natural Gas. Once all four options are evaluated inside the workbook, the `Calculation Engine` computes required physical fuel consumption after efficiency/COP, annual fuel expenditure, monthly fixed utility fees, required infrastructure CAPEX, annual maintenance, annualized CAPEX via `PMT()`, total annual TCO, normalized cost per Useful GJ, and overall economic ranking.
 
-However, once the project assumptions are entered into the workbook, the calculation engine evaluates much more than fuel expenditure.
-
-The model automatically determines:
-
-- Required physical fuel consumption after accounting for equipment efficiency.
-- Annual fuel purchasing cost.
-- Monthly fixed network charges.
-- Required infrastructure investment.
-- Annual maintenance expenditure.
-- Annualized infrastructure cost using the selected discount rate.
-- Total annual ownership cost.
-- Normalized cost per Useful GJ.
-- Overall economic ranking.
-
-The analysis reveals that although the Electric Heat Pump purchases more expensive energy, its significantly higher COP reduces required energy consumption enough to offset both electricity prices and higher infrastructure costs.
-
-Meanwhile, the Diesel option requires comparatively little infrastructure investment but becomes the most expensive solution once annual operating costs are considered.
-
-Instead of presenting several disconnected engineering calculations, the workbook produces a single commercial comparison where every alternative is evaluated using identical assumptions and financial methodology.
-
-Decision makers can therefore justify recommendations using lifecycle economics rather than isolated cost components.
+In this illustrative case, although the Electric Heat Pump purchases higher-priced energy per unit, its substantially higher COP reduces purchased energy volume enough to offset both electricity rates and higher upfront infrastructure CAPEX. Meanwhile, the Diesel option requires comparatively low upfront infrastructure CAPEX but ranks as the most expensive lifecycle option once annual fuel expenditure is included.
 
 ---
 
-## Formula Reference
+### Formula Reference
 
-<details>
-<summary>Project Input Sheet</summary>
+#### `Project Input` Sheet
+| Formula / Feature | Purpose |
+|---|---|
+| `IF()` | Unit conversion between MWh and Useful GJ |
+| Data Validation | Input integrity enforcement |
+| Named Ranges | Centralized parameter referencing across downstream sheets |
 
-| Formula | Purpose |
-|---------|----------|
-| IF | Unit conversion between MWh and Useful GJ |
-| Data Validation | Input integrity |
-| Named Ranges | Central parameter management |
+#### `Fuel Assumptions` Sheet
+| Formula / Feature | Purpose |
+|---|---|
+| `MAP()` | Dynamic evaluation across each fuel option |
+| `LAMBDA()` | Consistent conversion logic applied across rows |
+| `IF()` | Separates combustion efficiency (%) logic from Electric Heat Pump COP logic |
 
-</details>
+#### `Infrastructure Assumptions` Sheet
+| Formula / Feature | Purpose |
+|---|---|
+| `BYROW()` | Aggregates infrastructure investment items by technology |
+| `SUM()` | Consolidates total upfront CAPEX |
+| Dynamic Arrays | Automatically expands aggregations when infrastructure items are added |
 
-<details>
-<summary>Fuel Assumptions</summary>
+#### `Calculation Engine` Sheet
+| Formula / Feature | Purpose |
+|---|---|
+| `MAP()` | Computes annual physical fuel consumption |
+| `PMT()` | Calculates annualized infrastructure CAPEX using WACC and amortization period |
+| Dynamic Arrays | Calculates variable fuel, fixed utility, and O&M operating costs |
+| `RANK.EQ()` | Generates automatic economic ranking |
+| Array Arithmetic | Computes Normalized Cost per Useful GJ (LCOH) |
 
-| Formula | Purpose |
-|---------|----------|
-| MAP() | Evaluate every fuel type dynamically |
-| LAMBDA() | Apply identical conversion logic |
-| IF() | Separate combustion efficiency from Heat Pump COP calculations |
+#### `Sensitivity` Sheet
+| Formula / Feature | Purpose |
+|---|---|
+| Dynamic Arrays | Generates multi-scenario price sensitivity matrices |
+| Parameter References | Links directly to central parameter sheets |
+| Ranking Functions | Tracks recommendation stability as energy prices change |
 
-</details>
+---
 
-<details>
-<summary>Infrastructure Assumptions</summary>
-
-| Formula | Purpose |
-|---------|----------|
-| BYROW() | Aggregate infrastructure investment by technology |
-| SUM() | CAPEX consolidation |
-| Dynamic Arrays | Automatic expansion when new technologies are added |
-
-</details>
-
-<details>
-<summary>Calculation Engine</summary>
-
-| Formula | Purpose |
-|---------|----------|
-| MAP() | Annual physical fuel consumption |
-| PMT() | Annualized infrastructure investment |
-| Dynamic Arrays | Annual operating cost calculations |
-| RANK.EQ() | Automatic economic ranking |
-| Array Arithmetic | Normalized Cost per Useful GJ |
-
-</details>
-
-<details>
-<summary>Sensitivity Analysis</summary>
-
-| Formula | Purpose |
-|---------|----------|
-| Dynamic Arrays | Scenario matrix generation |
-| Parameter References | Central assumption updates |
-| Ranking Functions | Recommendation stability analysis |
-
-</details>
-
-## Validation Rules
+### Input Validation Rules
 
 | Field | Validation Rule | Error Behavior |
-|-------|-----------------|----------------|
-| Annual Useful Energy | Must be greater than zero | Calculation blocked |
+|---|---|---|
+| Annual Useful Energy | Must be $> 0$ | Calculation blocked |
 | Operating Hours | Positive numeric value | Warning displayed |
-| Discount Rate | 0–100% | Invalid percentage rejected |
+| Discount Rate (WACC) | $0\%$ to $100\%$ | Invalid percentage rejected |
 | Amortization Period | Positive integer | Annualization disabled until corrected |
-| Fuel Price | Cannot be negative | Cost calculations suspended |
-| Equipment Efficiency | Between 0% and 100% | Validation warning |
-| Heat Pump COP | Greater than zero | Electricity calculations prevented |
-| Infrastructure CAPEX | Cannot be negative | Annualized CAPEX unavailable |
-| Monthly Fixed Charge | Cannot be negative | Annual TCO warning |
-| Maintenance Rate | Between 0% and 100% | O&M calculation warning |
+| Fuel Price | Cannot be negative ($\ge 0$) | Cost calculations suspended |
+| Equipment Efficiency | Between $0\%$ and $100\%$ | Validation warning |
+| Heat Pump COP | Must be $> 0$ | Electricity calculations prevented |
+| Infrastructure CAPEX | Cannot be negative ($\ge 0$) | Annualized CAPEX unavailable |
+| Monthly Fixed Charge | Cannot be negative ($\ge 0$) | Annual TCO warning |
+| Maintenance Rate | Between $0\%$ and $100\%$ | O&M calculation warning |
+
+### Software Compatibility Note
+
+Because the Excel workbook uses modern dynamic array and lambda functions (`MAP()`, `LAMBDA()`, `BYROW()`), **Microsoft 365** or **Excel 2021+** (with dynamic array and `LAMBDA` support) is recommended for full automated functionality.
 
 </details>
 
 ---
 
-## Other Tools in This Series
+## Questions, Feedback & Ongoing Product Updates
 
-- **[DIN-743-Shaft-Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations)** — Does the shaft design satisfy the relevant calculation logic? — Apply DIN 743 shaft calculation standards to engineering design decisions.
-- **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — What will this construction scope cost under current assumptions? — Standardize construction tender estimating and transform completed estimates into reusable cost libraries.
-- **[aia-construction-cost-tracker-excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — How do estimates and tracked costs compare through delivery? — Compare construction estimates against actual costs throughout project delivery using AIA-standard formats.
-- **[construction-project-management-excel](https://github.com/HyVoid/construction-project-management-excel)** — Is the project financial position accurate after incorporating approved changes actual costs and billing progress? — Integrate budgets change orders progress billing and cash flow into a single construction project control framework.
-- **[residential-boq-template](https://github.com/HyVoid/residential-boq-template)** — What will this residential project cost and which divisions are already over budget? — Estimate residential construction costs from BOQ takeoffs and rates while tracking approved budgets against actual spending.
-- **[tunnel-cost-estimator-boq-excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — What will this drill-and-blast tunnel project cost under the assumed construction cycle? — Estimate drill-and-blast tunnel excavation, drilling, blasting, support, equipment, and labour requirements into a complete project cost and BOQ.
-- **[Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — What is the total material and reinforcement cost for the foundation substructure, and can I trace every commercial bid value back to the measured dimensions? — Calculate foundation concrete volumes, formwork areas, earthwork quantities, reinforcement tonnage via automated bar bending schedules, and commercial bill of quantities values from measured structural dimensions.
+This product is maintained and improved through practical use and user feedback. If you use the tool, you can ask questions, suggest improvements, report issues, or follow product updates through the links below:
+
+- **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or issue:** Use the **Report a bug** issue form under this repository's **Issues** tab (include your workbook version, affected worksheet or workflow step, expected vs. actual result, and reproducible steps).
+- **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+
+*Privacy & data handling reminder: Share synthetic or adequately de-identified examples only. Do not publish raw workbooks, utility bills, plant operating records, customer or facility identifiers, supplier tariffs under NDA, or confidential equipment quotations in public GitHub issues or discussions. For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone—check the current implementation before testing and use synthetic data whenever uncertain.*
 
 ---
 
-## Questions, Feedback & Product Updates
+## About Theseus Workshop
 
-This repository is part of the Theseus Workshop collection of lightweight, reusable decision-support tools. Feedback is welcome on practical usage questions, workflow gaps, reproducible calculation problems, and improvement ideas.
+**Practical industry frameworks, simplified into everyday Excel tools.**
 
-- **Questions and usage help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas and workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Technical bugs:** Use the **Report a bug** issue form in this repository. Include the tool / workbook version, affected workflow area, expected vs. actual result, and reproducible steps.
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
 
-## Privacy & Data Handling Notice
+- **Get this tool:** [Industrial Energy TCO & Fuel Cost Comparison Excel Workbook](https://www.theseusworkshop.com/l/wanpmw?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=industrial-energy-tco)
+- **Browse all toolkits:** [Theseus Workshop](https://www.theseusworkshop.com/)
 
-Please use synthetic or adequately de-identified examples when reporting issues. Do not publish raw workbooks, source exports, credentials, personal information, or confidential commercial records in public GitHub issues or discussions.
+### Companion Tools
 
-Do not publish utility bills, plant operating data, customer / facility identifiers, supplier tariffs under NDA, or confidential equipment quotations. Use synthetic energy prices and operating assumptions.
+If your energy evaluation is part of a broader industrial engineering or capital project workflow, these adjacent tools cover related decisions:
 
-For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone. Check the current implementation and applicable data-handling notes before testing with real business data. When uncertain, use synthetic data only.
+- **[DIN-743-Shaft-Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations)** — Evaluates industrial shaft design strength and fatigue safety factors according to DIN 743 calculation standards.
+- **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — Standardizes capital project and facility construction tender estimating while building reusable cost libraries.
+- **[aia-construction-cost-tracker-excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — Compares capital project estimates against actual tracked costs throughout execution using AIA-standard formats.
+- **[construction-project-management-excel](https://github.com/HyVoid/construction-project-management-excel)** — Integrates capital project budgets, approved change orders, actual costs, progress billing, and cash flow into one control framework.
+
+---
 
 ## License
 
-This project is licensed under the **Apache License 2.0**.
+The files in this repository are licensed under the **Apache License 2.0**.
 
-You are free to use, modify, and adapt this workbook for personal or commercial purposes in accordance with the terms of the Apache License 2.0.
-
-A copy of the license should be included with any redistribution or derivative work.
+You are free to use, modify, and adapt repository materials covered by this license for personal or commercial purposes in accordance with the terms of the Apache License 2.0. Please include a copy of the license with any redistribution or derivative work. If any packaged Excel deliverables downloaded via external store listings specify additional or separate terms, refer to the license documentation included with that package.
 
 ---
 
-**If this workbook helps improve your energy investment decisions, consider giving the repository a ⭐ to support future decision-support tools.**
+## Stay Connected with Theseus Workshop
+
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your project planning clearer, smoother, and more rewarding.
